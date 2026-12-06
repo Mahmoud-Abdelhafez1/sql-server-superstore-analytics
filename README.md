@@ -5,6 +5,8 @@
 ![pyodbc](https://img.shields.io/badge/pyodbc-SQL%20to%20Pandas-150458.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-Dashboard-orange.svg)
 
+**Interactive Case Study:** [View on Portfolio Website](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/sql-server-superstore.html)
+
 ---
 
 ## 1. Project Overview
