@@ -68,6 +68,9 @@ From the `central_superstore` SQL Server database (`1,175` orders / `2,323` line
 ### Star Schema ERD
 ![Star Schema ERD](images/erd_star_schema.png)
 
+### SSMS Database Diagram
+![SSMS Database Diagram](images/ssms_database_diagram.png)
+
 ### Executive Dashboard Overview
 ![Dashboard Overview](images/dashboard_overview.png)
 
@@ -88,6 +91,7 @@ sql-server-superstore-analytics/
 ├── images/
 │   ├── dashboard_overview.png
 │   ├── erd_star_schema.png
+│   ├── ssms_database_diagram.png
 │   └── ... (10 analytical chart PNGs)
 ├── notebooks/
 │   └── create_dashboard.ipynb
